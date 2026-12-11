@@ -1,0 +1,38 @@
+  name: Bug report
+  description: Report a problem with the Campsite API
+  title: "[Bug] "
+  labels: ["bug", "status: triage"]
+  body:
+    - type: markdown
+      attributes: 
+         value: Please give as much detail as you can.
+    - type: textarea
+      id: description
+      attributes: 
+        label: Describe the bug
+        description: What did you do, what happened, and what did you expect?
+      validations:
+        required: true
+    - type: dropdown
+      id: endpoint
+      attributes: 
+        label: Which part is affected?
+        options:
+          - /sites
+          - /reservations
+          - /campers
+          - Documentation
+       validations: 
+         required: true
+     - type: input
+       id: client
+       attributes:
+         label: Client or browser
+         placeholder: e.g. Chrome, curl, mobile app
+     - type: checkboxes
+       id: duplicate
+       attributes:
+         label: checks
+         options: 
+          - label: I looked for an existing issue first
+            required: true
