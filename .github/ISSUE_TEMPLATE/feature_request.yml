@@ -1,0 +1,15 @@
+  name: Feature request
+  description: Suggest an improvement for the Campsite API
+  title: "[Idea] "
+  labels: ["eenhancement", "status: triage"]
+  body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: How could it work?

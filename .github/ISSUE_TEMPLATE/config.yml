@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Camp office
+    url: https://example.com/camp-office
+    about: For booking help and general questions, not API bugs
